@@ -135,9 +135,9 @@ dependencies = [
 
 [[package]]
 name = "groebner"
-version = "0.6.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c6bf547fe00819311c475ae71a557ebe46944698e68b7e4d05422ba65644060"
+checksum = "6a8ca30219166c74a5960863ff1d8e18d2b5dfc771aa0fcdd6ca9da6dfae2cc3"
 dependencies = [
  "num-bigint",
  "num-integer",
